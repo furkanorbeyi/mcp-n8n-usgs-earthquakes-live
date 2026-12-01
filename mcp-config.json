@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apify-usgs-earthquakes-live": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "furkan_orbeyi/usgs-earthquakes-live"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<YOUR_APIFY_API_TOKEN>"
+      }
+    }
+  }
+}
